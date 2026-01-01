@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guest Check-in</title>
+    <style type="text/css">
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.4;
+            color: #333;
+            background: white;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+
+        h1 {
+            color: #555;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .booking-details {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+            border-left: 4px solid #2196F3;
+        }
+
+        .booking-details h3 {
+            margin-top: 0;
+            color: #2196F3;
+        }
+
+        .booking-details p {
+            margin: 5px 0;
+        }
+
+        .guest-info {
+            background-color: #e3f2fd;
+            border: 1px solid #bbdefb;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+
+        .reminder {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Guest Check-in Today! 👋</h1>
+        <p>Hi {{firstName}} {{lastName}},</p>
+        <p>A guest is scheduled to check in to your property today.</p>
+
+        <div class="booking-details">
+            <h3>Booking Details</h3>
+            <p><strong>Reference:</strong> {{reference}}</p>
+            <p><strong>Property:</strong> {{listingAddress}}</p>
+            <p><strong>Check-in:</strong> {{checkIn}}</p>
+            <p><strong>Check-out:</strong> {{checkOut}}</p>
+        </div>
+
+        <div class="guest-info">
+            <h3>Guest Information</h3>
+            <p><strong>Guest Name:</strong> {{guestName}}</p>
+            <p>Please ensure your property is ready and accessible for the guest's arrival.</p>
+        </div>
+
+        <div class="reminder">
+            <h3>📋 Important Reminders</h3>
+            <ul>
+                <li>Ensure the property is clean and ready for the guest</li>
+                <li>Have the check-in instructions ready</li>
+                <li>Be available to assist the guest if needed</li>
+                <li>Verify the guest's check-in code when they arrive</li>
+            </ul>
+        </div>
+
+        <p>Thank you for being a great host on MicroStay!</p>
+
+        <div class="footer">
+            This is an automated email, please do not reply.
+        </div>
+    </div>
+</body>
+
+</html>

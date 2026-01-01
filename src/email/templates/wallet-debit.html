@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet Credit - MicroStay</title>
+    <style type="text/css">
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.4;
+            color: #333;
+            background: white;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #2c5aa0;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #2c5aa0;
+            font-size: 24px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .success-icon {
+            text-align: center;
+            font-size: 48px;
+            color: #28a745;
+            margin: 20px 0;
+        }
+
+        .payment-details {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            margin: 20px 0;
+        }
+
+        .payment-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .payment-row:last-child {
+            border-bottom: none;
+            font-weight: bold;
+            font-size: 18px;
+            color: #2c5aa0;
+        }
+
+        .amount {
+            font-size: 24px;
+            font-weight: bold;
+            color: #28a745;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+        }
+
+        .contact-info {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">MicroStay</div>
+        </div>
+
+        <h1>Payment Confirmation</h1>
+
+        <div class="success-icon">✅</div>
+
+        <p>Dear {{firstName}},</p>
+
+        <p>This is to inform you that a debit of <strong>{{formatCurrency
+                amount}} {{currency}}</strong> has occured on your wallet.</p>
+
+        <div class="payment-details">
+            <div class="payment-row">
+                <span>Transaction Reference: </span>
+                <span>{{reference}}</span>
+            </div>
+            <div class="payment-row">
+                <span>Payment Date: </span>
+                <span>{{paymentDate}}</span>
+            </div>
+            <div class="payment-row">
+                <span>Payment Method: </span>
+                <span>{{paymentMethod}}</span>
+            </div>
+            <div class="payment-row">
+                <span>Payment Channel: </span>
+                <span>{{channel}}</span>
+            </div>
+            <div class="payment-row">
+                <span>Amount: </span>
+                <span>{{formatCurrency amount}} {{currency}}</span>
+            </div>
+        </div>
+
+        <div class="contact-info">
+            <p><strong>Need Help?</strong></p>
+            <p>If you have any questions about this payment or your booking, please don't hesitate to contact our
+                support team.</p>
+        </div>
+
+        <p>Thank you for choosing MicroStay!</p>
+
+        <div class="footer">
+            <p>This is an automated email, please do not reply.</p>
+            <p>© 2024 MicroStay. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Active</title>
+    <style type="text/css">
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.4;
+            color: #333;
+            background: white;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+
+        h1 {
+            color: #555;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .check-in-code {
+            font-size: 36px;
+            font-weight: bold;
+            text-align: center;
+            margin: 30px 0;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px dashed #ccc;
+        }
+
+        .booking-details {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+            border-left: 4px solid #4CAF50;
+        }
+
+        .booking-details h3 {
+            margin-top: 0;
+            color: #4CAF50;
+        }
+
+        .booking-details p {
+            margin: 5px 0;
+        }
+
+        .important-note {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Your Booking is Now Active! 🎉</h1>
+        <p>Hi {{firstName}} {{lastName}},</p>
+        <p>Great news! Your booking is now active and you can check in today.</p>
+
+        <div class="booking-details">
+            <h3>Booking Details</h3>
+            <p><strong>Reference:</strong> {{reference}}</p>
+            <p><strong>Property:</strong> {{listingAddress}}</p>
+            <p><strong>Check-in:</strong> {{checkIn}}</p>
+            <p><strong>Check-out:</strong> {{checkOut}}</p>
+        </div>
+
+        <div class="important-note">
+            <h3>🔑 Your Check-in Code</h3>
+            <p>Please provide this code to your host when checking in:</p>
+            <div class="check-in-code">{{checkInCode}}</div>
+        </div>
+
+        <p>We hope you have a wonderful stay! If you have any questions or need assistance, please don't hesitate to
+            contact us.</p>
+
+        <p>Thank you for choosing MicroStay!</p>
+
+        <div class="footer">
+            This is an automated email, please do not reply.
+        </div>
+    </div>
+</body>
+
+</html>
